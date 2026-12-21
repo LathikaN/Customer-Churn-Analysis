@@ -48,7 +48,7 @@ A telecom company is losing customers. This project finds how many customers lea
 - Do not base retention strategy on gender, because the gap is small.
 
 ## Dashboard
-![Dashboard]<img width="1920" height="950" alt="Screenshot (230)" src="https://github.com/user-attachments/assets/ce451d17-78a7-4fcd-9e83-b84f137b0db7" />
+<img width="1920" height="950" alt="Screenshot (230)" src="https://github.com/user-attachments/assets/ce451d17-78a7-4fcd-9e83-b84f137b0db7" />
 <img width="1920" height="971" alt="Screenshot (231)" src="https://github.com/user-attachments/assets/689b7702-ba93-4137-9920-080eac2c7bff" />
 <img width="1920" height="970" alt="Screenshot (232)" src="https://github.com/user-attachments/assets/031ae50c-40c2-482d-8c85-c817707810a4" />
 
